@@ -1,4 +1,4 @@
-# 12月16日→19.2M/S|2026年最新免费节点ClashX Meta订阅链接地址  更新时间 2026-12-16 11:48:50
+# 12月23日→19.4M/S|2026年最新免费节点ClashX Meta订阅链接地址  更新时间 2026-12-23 10:07:04
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://clashxmeta.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://clashxmeta.github.io/uploads/2026/12/0-20261216.yaml
-- https://clashxmeta.github.io/uploads/2026/12/1-20261216.yaml
-- https://clashxmeta.github.io/uploads/2026/12/2-20261216.yaml
-- https://clashxmeta.github.io/uploads/2026/12/3-20261216.yaml
-- https://clashxmeta.github.io/uploads/2026/12/4-20261216.yaml
+- https://clashxmeta.github.io/uploads/2026/12/0-20261223.yaml
+- https://clashxmeta.github.io/uploads/2026/12/1-20261223.yaml
+- https://clashxmeta.github.io/uploads/2026/12/2-20261223.yaml
+- https://clashxmeta.github.io/uploads/2026/12/3-20261223.yaml
+- https://clashxmeta.github.io/uploads/2026/12/4-20261223.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://clashxmeta.github.io/uploads/2026/12/0-20261216.txt
-- https://clashxmeta.github.io/uploads/2026/12/1-20261216.txt
-- https://clashxmeta.github.io/uploads/2026/12/2-20261216.txt
-- https://clashxmeta.github.io/uploads/2026/12/3-20261216.txt
-- https://clashxmeta.github.io/uploads/2026/12/4-20261216.txt
+- https://clashxmeta.github.io/uploads/2026/12/0-20261223.txt
+- https://clashxmeta.github.io/uploads/2026/12/1-20261223.txt
+- https://clashxmeta.github.io/uploads/2026/12/2-20261223.txt
+- https://clashxmeta.github.io/uploads/2026/12/3-20261223.txt
+- https://clashxmeta.github.io/uploads/2026/12/4-20261223.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://clashxmeta.github.io/uploads/2026/12/20261216.json
+- https://clashxmeta.github.io/uploads/2026/12/20261223.json
 
 ## 更多Clash节点订阅 ：
 
